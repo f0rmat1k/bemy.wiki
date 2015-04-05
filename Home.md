@@ -1,1 +1,1 @@
-Welcome to the bemy wiki!
+There are some recipes for using bemy.
