@@ -14,4 +14,4 @@ Task of creation for css file only:
 }
 ```
 
-Unfortunately, sublime doesn't support user input in the build system, so you will have to create build system for every needed situation.
+Unfortunately, sublime doesn't support user input in the build system, so you have to create build system for every needed situation.
